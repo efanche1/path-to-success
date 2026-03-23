@@ -65,3 +65,73 @@ table {
 }
 
 /* GLOBAL STYLES */
+h1 {
+    font-family: 'Kavoon';
+    font-size: 3em;
+}
+
+h2 {
+    font-family: 'Kavoon';
+    font-size: 2em;
+    color: var(--white);
+}
+
+nav h2, h3 {
+    font-size: 1.5em;
+}
+
+h3 {
+    color: var(--yellow);
+}
+
+h4 {
+    font-size: 1.15em;
+}
+
+body {
+    font-family: 'Inter';
+    max-width: 450px;
+    background-color: var(--lavender);
+    margin: 0 auto;
+}
+
+/* LOCAL STYLES */
+header {
+    background-color: var(--purple);
+    text-align: center;
+    color: var(--white);
+    padding-top: 1.5em;
+    padding-bottom: 2.5em;
+}
+
+header p {
+    width: 50%;
+    margin: 0 auto;
+    padding-top: 1em;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: var(--yellow);
+    padding: 1em 1.25em 1.25em 1.25em;
+}
+
+nav h2 {
+    font-family: 'Inter';
+    font-style: italic;
+    color: var(--dark-gray);
+    padding-bottom: 0.25em;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    background-color: var(--white);
+    margin: 0.3em 0;
+    padding: 1em 0;
+}
