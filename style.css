@@ -82,10 +82,12 @@ nav h2, h3 {
 
 h3 {
     color: var(--yellow);
+    font-weight: 600;
 }
 
 h4 {
     font-size: 1.15em;
+    font-weight: bold;
 }
 
 body {
@@ -135,3 +137,67 @@ nav a {
     margin: 0.3em 0;
     padding: 1em 0;
 }
+
+section:nth-of-type(odd){
+    background-color: var(--purple)
+}
+
+section:nth-of-type(even) {
+    background-color: var(--pink);
+}
+
+section {
+    padding: 1.25em 1em 1.25em 1em;
+}
+
+section:first-of-type div div {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 1.5em;
+    margin: 1em 0.5em 0.25em 0.5em;
+    color: var(--dark-gray);
+    line-height: 1.5em;
+}
+
+section:first-of-type h3 {
+    padding-top: 0.5em;
+}
+
+section:first-of-type h4 {
+    color: var(--purple);
+    padding: 0.5em 0 0.25em 0;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 0.5em;
+}
+
+ul li {
+    font-weight: bold;
+    font-size: 1.15em;
+    padding: 1.75em 1em;
+    margin: 0.5em;
+    text-align: center;
+    border-radius: 10px;
+}
+
+ul :nth-child(1) {
+    background-color: var(--teal);
+}
+
+ul :nth-child(2) {
+    background-color: var(--lavender);
+}
+
+ul :nth-child(3) {
+    background-color: var(--yellow);
+}
+
+ul :nth-child(4) {
+    background-color: var(--white);
+}
+
+
+
